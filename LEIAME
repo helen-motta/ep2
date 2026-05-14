@@ -1,0 +1,18 @@
+Compilacao:
+    make
+
+Execucao:
+    ./ep2 n d k <i|e> [-debug]
+
+Exemplos:
+    ./ep2 10 100 5 i
+    ./ep2 10 100 5 e
+    ./ep2 10 100 5 e -debug
+
+Parametros:
+    n        numero de voltas
+    d        comprimento do velodromo em metros
+    k        numero de equipes
+    i        abordagem ingenua: um mutex global para o velodromo
+    e        abordagem eficiente: um mutex por metro do velodromo
+    -debug   imprime o estado do velodromo no stderr a cada 60ms simulados
